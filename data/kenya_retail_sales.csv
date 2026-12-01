@@ -1,0 +1,301 @@
+order_id,order_date,customer_name,county,product,category,quantity,unit_price,payment_method
+ORD0001,2024-01-13,Achieng Wanjala,Kiambu,Exercise Book,Stationery,1,55,M-Pesa
+ORD0002,2024-04-21,Mutua Mwangi,Mombasa,Cooking Oil 1L,Groceries,1,320,M-Pesa
+ORD0003,2024-02-01,Mwangi Sang,Nairobi,T-Shirt,Clothing,4,730,M-Pesa
+ORD0004,2024-01-12,Atieno Wekesa,Kisumu,School Bag,Stationery,10,1780,M-Pesa
+ORD0005,2024-05-23,Owino Njoroge,Kiambu,Detergent 1kg,Household,2,400,M-Pesa
+ORD0006,2024-01-17,Kibet Otieno,Nyeri,Airtime Card,Telecom,1,110,M-Pesa
+ORD0007,2024-04-29,Kibet Makau,Uasin Gishu,Detergent 1kg,Household,3,430,M-Pesa
+ORD0008,2024-03-17,Njoroge Karanja,Uasin Gishu,Bread,Groceries,1,65,Cash
+ORD0009,2024-04-17,Kiprop Owuor,Nakuru,Power Bank,Electronics,1,2490,Card
+ORD0010,2024-01-20,Maina Wanjala,Nyeri,T-Shirt,Clothing,10,730,Cash
+ORD0011,2024-06-01,Barasa Sang,Kakamega,Exercise Book,Stationery,3,65,M-Pesa
+ORD0012,2024-06-19,Achieng Otieno,Kajiado,Sugar 1kg,Groceries,2,160,Cash
+ORD0013,2024-06-20,Wafula Kamau,Kakamega,Sandals,Clothing,3,950,M-Pesa
+ORD0014,2024-03-14,Njeri Barasa,Machakos,Rice 2kg,Groceries,1,320,M-Pesa
+ORD0015,2024-04-12,Atieno Ruto,Nakuru,Bedsheet,Household,1,2190,Cash
+ORD0016,2024-04-01,Akinyi Kimani,Mombasa,Detergent 1kg,Household,3,410,M-Pesa
+ORD0017,2024-02-29,Wanjiku Karanja,Nyeri,Bread,Groceries,1,65,M-Pesa
+ORD0018,2024-05-16,Wafula Gichuru,Nyeri,Power Bank,Electronics,1,2480,M-Pesa
+ORD0019,2024-06-23,Chelagat Wanjala,Machakos,Milk 500ml,Groceries,2,40,M-Pesa
+ORD0020,2024-04-12,Otieno Kariuki,Kiambu,School Bag,Stationery,2,1790,Airtel Money
+ORD0021,2024-06-02,Otieno Ochieng,Nairobi,Sandals,Clothing,1,950,M-Pesa
+ORD0022,2024-06-06,Wanjiku Mwangi,Mombasa,Detergent 1kg,Household,5,400,M-Pesa
+ORD0023,2024-06-03,Wafula Karanja,Kiambu,Milk 500ml,Groceries,10,60,M-Pesa
+ORD0024,2024-03-20,Achieng Wekesa,Kiambu,Bedsheet,Household,2,2230,Cash
+ORD0025,2024-02-11,Njoroge Kamau,Mombasa,Earphones,Electronics,4,1230,Airtel Money
+ORD0026,2024-05-19,Wanjiku Musyoka,Kisumu,Sufuria Set,Household,1,3510,Airtel Money
+ORD0027,2024-02-12,Wafula Barasa,Meru,Sugar 1kg,Groceries,2,160,M-Pesa
+ORD0028,2024-06-05,Chelagat Kariuki,Mombasa,Sufuria Set,Household,2,3510,Cash
+ORD0029,2024-04-01,Simiyu Kamau,Nairobi,Phone Charger,Electronics,2,850,Cash
+ORD0030,2024-06-03,Wafula Makau,Kajiado,Bedsheet,Household,1,2200,Airtel Money
+ORD0031,2024-02-28,Barasa Kariuki,Uasin Gishu,Pen (pack),Stationery,1,110,M-Pesa
+ORD0032,2024-03-29,Chelagat Mwangi,Kilifi,Maize Flour 2kg,Groceries,5,210,M-Pesa
+ORD0033,2024-02-15,Mutua Owuor,Kiambu,School Bag,Stationery,2,1800,Cash
+ORD0034,2024-01-22,Simiyu Njoroge,Nakuru,School Bag,Stationery,2,1830,Airtel Money
+ORD0035,2024-04-29,Chelagat Wekesa,Nyeri,Maize Flour 2kg,Groceries,2,180,Cash
+ORD0036,2024-05-20,Njeri Kamau,Nairobi,Bedsheet,Household,1,2210,Cash
+ORD0037,2024-02-19,Owino Kariuki,Nairobi,Rice 2kg,Groceries,2,290,M-Pesa
+ORD0038,2024-03-24,Auma Wanjala,Machakos,Power Bank,Electronics,3,2500,Cash
+ORD0039,2024-06-18,Kibet Musyoka,Machakos,Cooking Oil 1L,Groceries,5,330,Cash
+ORD0040,2024-05-14,Njoroge Kamau,Kakamega,Sufuria Set,Household,2,3500,Cash
+ORD0041,2024-05-01,Muthoni Ochieng,Meru,Maize Flour 2kg,Groceries,1,180,M-Pesa
+ORD0042,2024-01-28,Atieno Otieno,Mombasa,Sufuria Set,Household,3,3530,M-Pesa
+ORD0043,2024-05-23,Wanjiku Mwangi,Kakamega,Cooking Oil 1L,Groceries,2,310,M-Pesa
+ORD0044,2024-04-25,Njoroge Wanjala,Kakamega,Sufuria Set,Household,3,3500,M-Pesa
+ORD0045,2024-02-21,Owino Makau,Nakuru,Phone Charger,Electronics,5,850,M-Pesa
+ORD0046,2024-06-20,Mwangi Langat,Kiambu,School Bag,Stationery,1,1830,M-Pesa
+ORD0047,2024-02-09,Wambui Njuguna,Nakuru,Power Bank,Electronics,5,2490,M-Pesa
+ORD0048,2024-01-25,Adhiambo Karanja,Nakuru,Milk 500ml,Groceries,1,90,Airtel Money
+ORD0049,2024-05-11,Adhiambo Owuor,Machakos,Phone Charger,Electronics,3,850,M-Pesa
+ORD0050,2024-01-05,Nyambura Wanjala,Kakamega,Exercise Book,Stationery,3,45,M-Pesa
+ORD0051,2024-06-08,Omondi Musyoka,Kiambu,Maize Flour 2kg,Groceries,1,200,M-Pesa
+ORD0052,2024-03-10,Otieno Njoroge,Kisumu,Phone Charger,Electronics,1,840,Cash
+ORD0053,2024-05-17,Njoroge Sang,Kakamega,T-Shirt,Clothing,2,750,Cash
+ORD0054,2024-06-25,Kiprop Langat,Kiambu,Sugar 1kg,Groceries,1,160,M-Pesa
+ORD0055,2024-01-22,Muthoni Barasa,Kiambu,Maize Flour 2kg,Groceries,4,170,M-Pesa
+ORD0056,2024-05-21,Mutua Ruto,Nyeri,Rice 2kg,Groceries,1,320,M-Pesa
+ORD0057,2024-02-11,Auma Otieno,Nakuru,Sufuria Set,Household,5,3500,M-Pesa
+ORD0058,2024-02-22,Omondi Makau,Meru,Power Bank,Electronics,2,2500,M-Pesa
+ORD0059,2024-03-05,Otieno Kamau,Nairobi,Earphones,Electronics,4,1210,Cash
+ORD0060,2024-03-03,Wangari Ochieng,Kilifi,Detergent 1kg,Household,2,410,Cash
+ORD0061,2024-04-10,Njoroge Onyango,Kajiado,T-Shirt,Clothing,2,780,M-Pesa
+ORD0062,2024-06-29,Simiyu Wekesa,Machakos,Phone Charger,Electronics,1,860,Airtel Money
+ORD0063,2024-06-09,Simiyu Ruto,Machakos,Cooking Oil 1L,Groceries,1,320,M-Pesa
+ORD0064,2024-06-20,Omondi Gichuru,Mombasa,Sugar 1kg,Groceries,4,180,M-Pesa
+ORD0065,2024-03-09,Wangari Kamau,Kisumu,Cooking Oil 1L,Groceries,1,350,M-Pesa
+ORD0066,2024-03-20,Chebet Njuguna,Nakuru,Exercise Book,Stationery,1,65,M-Pesa
+ORD0067,2024-05-08,Gitau Kariuki,Mombasa,School Bag,Stationery,2,1790,M-Pesa
+ORD0068,2024-01-23,Njeri Kimani,Nyeri,Maize Flour 2kg,Groceries,1,170,M-Pesa
+ORD0069,2024-02-29,Achieng Sang,Meru,Maize Flour 2kg,Groceries,1,180,Cash
+ORD0070,2024-05-06,Njeri Onyango,Kajiado,Milk 500ml,Groceries,3,80,M-Pesa
+ORD0071,2024-05-11,Gitau Langat,Kajiado,Milk 500ml,Groceries,4,40,Cash
+ORD0072,2024-05-09,Kibet Kamau,Kilifi,Sufuria Set,Household,5,3500,M-Pesa
+ORD0073,2024-02-04,Gitau Njuguna,Kiambu,Phone Charger,Electronics,1,840,M-Pesa
+ORD0074,2024-06-09,Atieno Barasa,Kakamega,Sandals,Clothing,2,930,M-Pesa
+ORD0075,2024-05-08,Atieno Mwangi,Kilifi,Sandals,Clothing,3,940,M-Pesa
+ORD0076,2024-03-08,Mwangi Kariuki,Mombasa,Bedsheet,Household,4,2200,Cash
+ORD0077,2024-01-20,Barasa Onyango,Nairobi,Sandals,Clothing,4,980,M-Pesa
+ORD0078,2024-03-25,Auma Onyango,Nyeri,Airtime Card,Telecom,2,90,M-Pesa
+ORD0079,2024-03-09,Akinyi Ochieng,Kajiado,Maize Flour 2kg,Groceries,1,210,M-Pesa
+ORD0080,2024-03-14,Wangari Makau,Kakamega,Bedsheet,Household,3,2200,Cash
+ORD0081,2024-01-22,Barasa Kamau,Kisumu,Detergent 1kg,Household,1,410,M-Pesa
+ORD0082,2024-04-09,Chebet Kariuki,Kiambu,Sufuria Set,Household,10,3530,M-Pesa
+ORD0083,2024-02-03,Muthoni Musyoka,Kisumu,Milk 500ml,Groceries,10,60,Card
+ORD0084,2024-05-04,Adhiambo Kamau,Nakuru,Pen (pack),Stationery,2,120,M-Pesa
+ORD0085,2024-02-06,Mutua Njuguna,Machakos,Bedsheet,Household,2,2230,M-Pesa
+ORD0086,2024-03-27,Owino Kimani,Kiambu,Exercise Book,Stationery,1,35,Card
+ORD0087,2024-03-15,Auma Njuguna,Kiambu,Airtime Card,Telecom,5,80,M-Pesa
+ORD0088,2024-03-11,Nasike Otieno,Kisumu,Sugar 1kg,Groceries,5,170,M-Pesa
+ORD0089,2024-03-09,Mutua Musyoka,Uasin Gishu,Power Bank,Electronics,1,2500,M-Pesa
+ORD0090,2024-06-10,Adhiambo Wanjala,Meru,Pen (pack),Stationery,5,140,M-Pesa
+ORD0091,2024-04-15,Wangari Gichuru,Nakuru,Sugar 1kg,Groceries,5,140,M-Pesa
+ORD0092,2024-05-20,Njeri Njoroge,Kakamega,Power Bank,Electronics,1,2530,M-Pesa
+ORD0093,2024-06-16,Auma Kimani,Kilifi,Power Bank,Electronics,1,2500,M-Pesa
+ORD0094,2024-06-13,Kiprop Mwangi,Mombasa,Bedsheet,Household,1,2220,M-Pesa
+ORD0095,2024-03-26,Maina Makau,Machakos,Bedsheet,Household,2,2200,M-Pesa
+ORD0096,2024-03-28,Atieno Mwangi,Uasin Gishu,Airtime Card,Telecom,1,100,M-Pesa
+ORD0097,2024-04-15,Adhiambo Langat,Kajiado,Earphones,Electronics,5,1200,M-Pesa
+ORD0098,2024-01-16,Barasa Ruto,Nyeri,School Bag,Stationery,1,1800,Airtel Money
+ORD0099,2024-03-04,Adhiambo Kimani,Kilifi,Milk 500ml,Groceries,1,60,M-Pesa
+ORD0100,2024-04-18,Wambui Karanja,Nyeri,Power Bank,Electronics,1,2480,M-Pesa
+ORD0101,2024-05-15,Nasike Makau,Kakamega,Sugar 1kg,Groceries,5,180,M-Pesa
+ORD0102,2024-05-13,Akinyi Ochieng,Kajiado,Rice 2kg,Groceries,1,290,Cash
+ORD0103,2024-01-11,Wanjiku Wekesa,Mombasa,Sandals,Clothing,2,940,M-Pesa
+ORD0104,2024-06-09,Auma Musyoka,Kilifi,Cooking Oil 1L,Groceries,10,320,M-Pesa
+ORD0105,2024-05-14,Kibet Kariuki,Machakos,Rice 2kg,Groceries,1,280,M-Pesa
+ORD0106,2024-04-27,Auma Owuor,Kilifi,Maize Flour 2kg,Groceries,2,160,Cash
+ORD0107,2024-05-20,Mwangi Kamau,Machakos,Phone Charger,Electronics,2,880,Cash
+ORD0108,2024-05-07,Akinyi Langat,Kiambu,Power Bank,Electronics,1,2480,M-Pesa
+ORD0109,2024-01-09,Wambui Owuor,Kajiado,T-Shirt,Clothing,1,760,M-Pesa
+ORD0110,2024-03-15,Simiyu Musyoka,Kiambu,School Bag,Stationery,1,1800,M-Pesa
+ORD0111,2024-02-19,Mwangi Makau,Mombasa,Airtime Card,Telecom,3,100,M-Pesa
+ORD0112,2024-05-06,Muthoni Njoroge,Mombasa,Power Bank,Electronics,10,2490,M-Pesa
+ORD0113,2024-01-14,Chebet Kamau,Nyeri,Cooking Oil 1L,Groceries,5,320,M-Pesa
+ORD0114,2024-04-25,Wambui Owuor,Kajiado,Cooking Oil 1L,Groceries,1,300,M-Pesa
+ORD0115,2024-02-17,Gitau Musyoka,Kajiado,Sugar 1kg,Groceries,1,160,M-Pesa
+ORD0116,2024-03-25,Wangari Njoroge,Kiambu,Power Bank,Electronics,4,2520,M-Pesa
+ORD0117,2024-02-01,Atieno Kariuki,Machakos,Earphones,Electronics,1,1190,M-Pesa
+ORD0118,2024-06-29,Barasa Kariuki,Uasin Gishu,Power Bank,Electronics,1,2520,M-Pesa
+ORD0119,2024-05-01,Wanjiku Langat,Mombasa,Sandals,Clothing,1,950,Cash
+ORD0120,2024-04-28,Achieng Otieno,Kisumu,School Bag,Stationery,1,1780,M-Pesa
+ORD0121,2024-03-26,Muthoni Otieno,Kisumu,Sugar 1kg,Groceries,1,170,Cash
+ORD0122,2024-06-01,Chelagat Mwangi,Nairobi,Exercise Book,Stationery,1,55,Cash
+ORD0123,2024-04-29,Maina Kimani,Kisumu,Rice 2kg,Groceries,3,320,Card
+ORD0124,2024-02-16,Wanjiku Onyango,Kajiado,Bedsheet,Household,5,2200,Cash
+ORD0125,2024-04-27,Wafula Gichuru,Kiambu,Phone Charger,Electronics,4,860,M-Pesa
+ORD0126,2024-01-17,Gitau Otieno,Kakamega,School Bag,Stationery,1,1800,M-Pesa
+ORD0127,2024-01-27,Achieng Ruto,Nyeri,Exercise Book,Stationery,10,55,M-Pesa
+ORD0128,2024-06-30,Wangari Njoroge,Mombasa,Rice 2kg,Groceries,2,310,M-Pesa
+ORD0129,2024-06-19,Maina Ochieng,Kisumu,Sandals,Clothing,3,950,M-Pesa
+ORD0130,2024-03-07,Chebet Makau,Mombasa,Earphones,Electronics,1,1210,M-Pesa
+ORD0131,2024-05-28,Chebet Owuor,Kiambu,Phone Charger,Electronics,1,850,M-Pesa
+ORD0132,2024-01-26,Gitau Makau,Nairobi,Phone Charger,Electronics,2,850,M-Pesa
+ORD0133,2024-04-05,Otieno Onyango,Mombasa,Bedsheet,Household,4,2200,M-Pesa
+ORD0134,2024-04-05,Njoroge Njoroge,Kakamega,Airtime Card,Telecom,5,100,M-Pesa
+ORD0135,2024-06-30,Muthoni Njuguna,Mombasa,Maize Flour 2kg,Groceries,2,170,M-Pesa
+ORD0136,2024-03-06,Otieno Gichuru,Kajiado,Exercise Book,Stationery,1,55,M-Pesa
+ORD0137,2024-04-14,Akinyi Njuguna,Nakuru,Airtime Card,Telecom,4,80,M-Pesa
+ORD0138,2024-05-06,Atieno Karanja,Kiambu,Sugar 1kg,Groceries,1,160,M-Pesa
+ORD0139,2024-01-24,Gitau Njoroge,Machakos,School Bag,Stationery,2,1800,M-Pesa
+ORD0140,2024-04-16,Otieno Onyango,Kajiado,T-Shirt,Clothing,3,750,M-Pesa
+ORD0141,2024-04-03,Gitau Kariuki,Machakos,Pen (pack),Stationery,2,140,Cash
+ORD0142,2024-02-10,Mutua Ochieng,Kiambu,Airtime Card,Telecom,2,80,M-Pesa
+ORD0143,2024-02-03,Wanjiku Otieno,Meru,Pen (pack),Stationery,3,150,M-Pesa
+ORD0144,2024-04-04,Simiyu Musyoka,Nakuru,School Bag,Stationery,2,1790,M-Pesa
+ORD0145,2024-01-18,Kamau Kimani,Kakamega,Power Bank,Electronics,2,2500,Cash
+ORD0146,2024-01-12,Barasa Owuor,Nairobi,Airtime Card,Telecom,1,100,M-Pesa
+ORD0147,2024-06-07,Wambui Njoroge,Kilifi,School Bag,Stationery,5,1790,Cash
+ORD0148,2024-02-20,Owino Karanja,Nakuru,Phone Charger,Electronics,2,870,M-Pesa
+ORD0149,2024-02-10,Adhiambo Njuguna,Kiambu,Cooking Oil 1L,Groceries,5,340,M-Pesa
+ORD0150,2024-06-21,Otieno Owuor,Kiambu,Airtime Card,Telecom,5,80,M-Pesa
+ORD0151,2024-03-19,Kibet Barasa,Machakos,Sandals,Clothing,2,950,M-Pesa
+ORD0152,2024-02-15,Wanjiku Kamau,Nyeri,Pen (pack),Stationery,2,150,Airtel Money
+ORD0153,2024-06-07,Maina Makau,Nakuru,Sandals,Clothing,2,950,Cash
+ORD0154,2024-04-01,Mutua Njuguna,Kiambu,School Bag,Stationery,1,1790,Cash
+ORD0155,2024-02-03,Achieng Owuor,Kajiado,Sufuria Set,Household,1,3480,M-Pesa
+ORD0156,2024-02-04,Wanjiku Mwangi,Nyeri,Cooking Oil 1L,Groceries,3,340,Cash
+ORD0157,2024-05-05,Omondi Njoroge,Kilifi,Rice 2kg,Groceries,1,290,Cash
+ORD0158,2024-06-05,Maina Ruto,Nakuru,Phone Charger,Electronics,4,840,M-Pesa
+ORD0159,2024-05-08,Barasa Kariuki,Nyeri,Earphones,Electronics,1,1230,M-Pesa
+ORD0160,2024-01-10,Chebet Njoroge,Machakos,Sufuria Set,Household,1,3500,M-Pesa
+ORD0161,2024-02-13,Chelagat Ruto,Kiambu,Earphones,Electronics,5,1210,Cash
+ORD0162,2024-04-25,Atieno Musyoka,Nyeri,Cooking Oil 1L,Groceries,10,330,M-Pesa
+ORD0163,2024-06-10,Nasike Kimani,Kajiado,Rice 2kg,Groceries,10,290,Cash
+ORD0164,2024-05-27,Njeri Njuguna,Uasin Gishu,Earphones,Electronics,10,1220,Cash
+ORD0165,2024-01-13,Omondi Musyoka,Kisumu,Sandals,Clothing,1,950,M-Pesa
+ORD0166,2024-02-26,Njeri Onyango,Nyeri,Exercise Book,Stationery,3,35,M-Pesa
+ORD0167,2024-02-03,Barasa Barasa,Nyeri,T-Shirt,Clothing,5,760,M-Pesa
+ORD0168,2024-03-31,Omondi Ochieng,Meru,Maize Flour 2kg,Groceries,1,160,M-Pesa
+ORD0169,2024-05-30,Njeri Kariuki,Uasin Gishu,Phone Charger,Electronics,2,870,M-Pesa
+ORD0170,2024-03-03,Wambui Wekesa,Kakamega,Bedsheet,Household,1,2200,M-Pesa
+ORD0171,2024-03-08,Wanjiku Otieno,Kilifi,Milk 500ml,Groceries,2,60,Cash
+ORD0172,2024-05-12,Simiyu Karanja,Mombasa,Pen (pack),Stationery,2,150,M-Pesa
+ORD0173,2024-01-07,Adhiambo Njoroge,Mombasa,Maize Flour 2kg,Groceries,1,160,M-Pesa
+ORD0174,2024-06-17,Chebet Wekesa,Machakos,Rice 2kg,Groceries,2,270,M-Pesa
+ORD0175,2024-02-14,Njoroge Onyango,Kiambu,Sufuria Set,Household,4,3520,M-Pesa
+ORD0176,2024-01-02,Adhiambo Langat,Kajiado,Cooking Oil 1L,Groceries,3,350,Card
+ORD0177,2024-01-27,Auma Barasa,Kilifi,Sugar 1kg,Groceries,1,190,M-Pesa
+ORD0178,2024-03-09,Gitau Wanjala,Kilifi,Exercise Book,Stationery,3,55,M-Pesa
+ORD0179,2024-02-25,Achieng Musyoka,Nairobi,Sufuria Set,Household,1,3500,M-Pesa
+ORD0180,2024-03-24,Chebet Kimani,Uasin Gishu,Phone Charger,Electronics,5,850,M-Pesa
+ORD0181,2024-05-15,Wambui Kamau,Nairobi,School Bag,Stationery,2,1830,M-Pesa
+ORD0182,2024-04-10,Muthoni Sang,Kiambu,Phone Charger,Electronics,3,850,M-Pesa
+ORD0183,2024-01-29,Kamau Gichuru,Nakuru,Bread,Groceries,1,65,M-Pesa
+ORD0184,2024-02-05,Wambui Otieno,Kajiado,Milk 500ml,Groceries,1,40,M-Pesa
+ORD0185,2024-04-03,Chebet Wanjala,Kilifi,Cooking Oil 1L,Groceries,4,310,M-Pesa
+ORD0186,2024-02-22,Kamau Otieno,Nairobi,School Bag,Stationery,1,1790,Card
+ORD0187,2024-02-03,Kamau Kariuki,Kisumu,Sugar 1kg,Groceries,2,160,M-Pesa
+ORD0188,2024-03-06,Omondi Otieno,Kajiado,T-Shirt,Clothing,1,750,Cash
+ORD0189,2024-06-07,Simiyu Kamau,Machakos,Exercise Book,Stationery,4,85,M-Pesa
+ORD0190,2024-06-29,Otieno Wanjala,Nyeri,Sufuria Set,Household,1,3490,M-Pesa
+ORD0191,2024-01-01,Njoroge Kariuki,Kisumu,Sugar 1kg,Groceries,1,160,Cash
+ORD0192,2024-01-25,Barasa Njoroge,Kakamega,Cooking Oil 1L,Groceries,1,300,M-Pesa
+ORD0193,2024-02-10,Omondi Kariuki,Kajiado,Sufuria Set,Household,2,3500,M-Pesa
+ORD0194,2024-01-21,Barasa Wanjala,Kiambu,Bread,Groceries,5,55,M-Pesa
+ORD0195,2024-04-11,Simiyu Mwangi,Machakos,Pen (pack),Stationery,2,110,Card
+ORD0196,2024-03-08,Mutua Wanjala,Meru,Maize Flour 2kg,Groceries,1,190,M-Pesa
+ORD0197,2024-06-01,Maina Gichuru,Kilifi,Phone Charger,Electronics,1,880,M-Pesa
+ORD0198,2024-04-25,Akinyi Wanjala,Kajiado,Exercise Book,Stationery,4,55,M-Pesa
+ORD0199,2024-03-06,Kibet Barasa,Nakuru,Sandals,Clothing,3,980,M-Pesa
+ORD0200,2024-06-29,Owino Gichuru,Nakuru,Phone Charger,Electronics,1,850,Cash
+ORD0201,2024-03-30,Kiprop Barasa,Uasin Gishu,Phone Charger,Electronics,2,860,Airtel Money
+ORD0202,2024-06-17,Kamau Kariuki,Machakos,Earphones,Electronics,1,1190,M-Pesa
+ORD0203,2024-04-21,Auma Kariuki,Kiambu,Milk 500ml,Groceries,3,60,M-Pesa
+ORD0204,2024-04-09,Wangari Otieno,Nairobi,Rice 2kg,Groceries,1,290,M-Pesa
+ORD0205,2024-06-10,Omondi Makau,Nairobi,T-Shirt,Clothing,2,750,M-Pesa
+ORD0206,2024-04-20,Wambui Sang,Nyeri,School Bag,Stationery,3,1780,Cash
+ORD0207,2024-06-16,Maina Sang,Mombasa,T-Shirt,Clothing,3,750,M-Pesa
+ORD0208,2024-03-07,Gitau Ochieng,Machakos,Rice 2kg,Groceries,2,320,M-Pesa
+ORD0209,2024-04-18,Barasa Makau,Nairobi,School Bag,Stationery,1,1800,M-Pesa
+ORD0210,2024-03-24,Maina Kamau,Machakos,T-Shirt,Clothing,5,750,Cash
+ORD0211,2024-02-25,Kiprop Kariuki,Meru,Rice 2kg,Groceries,1,270,M-Pesa
+ORD0212,2024-05-11,Wanjiku Njuguna,Meru,Sandals,Clothing,3,950,M-Pesa
+ORD0213,2024-02-17,Adhiambo Musyoka,Kiambu,Sandals,Clothing,10,950,Cash
+ORD0214,2024-04-07,Adhiambo Otieno,Nairobi,Pen (pack),Stationery,1,100,M-Pesa
+ORD0215,2024-01-28,Mwangi Onyango,Kajiado,T-Shirt,Clothing,2,760,M-Pesa
+ORD0216,2024-04-10,Wangari Kariuki,Nakuru,Sufuria Set,Household,10,3500,M-Pesa
+ORD0217,2024-05-23,Simiyu Barasa,Nakuru,Sugar 1kg,Groceries,2,160,M-Pesa
+ORD0218,2024-05-20,Gitau Wekesa,Kakamega,T-Shirt,Clothing,10,780,M-Pesa
+ORD0219,2024-06-24,Auma Langat,Kilifi,Phone Charger,Electronics,3,850,M-Pesa
+ORD0220,2024-06-16,Omondi Owuor,Kakamega,Maize Flour 2kg,Groceries,1,180,M-Pesa
+ORD0221,2024-03-18,Nasike Kimani,Nairobi,Sugar 1kg,Groceries,1,170,M-Pesa
+ORD0222,2024-03-29,Gitau Sang,Nairobi,Exercise Book,Stationery,2,55,M-Pesa
+ORD0223,2024-03-05,Muthoni Ochieng,Nyeri,Airtime Card,Telecom,3,90,M-Pesa
+ORD0224,2024-03-29,Chelagat Wekesa,Mombasa,Phone Charger,Electronics,3,850,Card
+ORD0225,2024-06-25,Muthoni Mwangi,Kilifi,Detergent 1kg,Household,2,410,Card
+ORD0226,2024-06-26,Chebet Musyoka,Kiambu,Detergent 1kg,Household,1,410,Cash
+ORD0227,2024-03-08,Mutua Barasa,Nakuru,Sandals,Clothing,2,940,M-Pesa
+ORD0228,2024-02-06,Wambui Karanja,Mombasa,Detergent 1kg,Household,2,390,M-Pesa
+ORD0229,2024-03-23,Wangari Sang,Kakamega,Detergent 1kg,Household,1,390,M-Pesa
+ORD0230,2024-06-22,Achieng Njoroge,Kilifi,Sandals,Clothing,2,960,M-Pesa
+ORD0231,2024-06-23,Simiyu Owuor,Kiambu,Maize Flour 2kg,Groceries,2,160,M-Pesa
+ORD0232,2024-04-16,Gitau Wekesa,Uasin Gishu,Bedsheet,Household,1,2200,M-Pesa
+ORD0233,2024-05-14,Atieno Kariuki,Kisumu,Pen (pack),Stationery,2,130,M-Pesa
+ORD0234,2024-03-15,Omondi Njuguna,Kakamega,T-Shirt,Clothing,2,750,M-Pesa
+ORD0235,2024-03-29,Chebet Karanja,Kiambu,Sufuria Set,Household,4,3500,M-Pesa
+ORD0236,2024-06-11,Achieng Otieno,Machakos,Exercise Book,Stationery,1,55,Cash
+ORD0237,2024-01-28,Wanjiku Otieno,Mombasa,School Bag,Stationery,1,1780,Cash
+ORD0238,2024-05-19,Muthoni Kimani,Nyeri,Bedsheet,Household,3,2180,M-Pesa
+ORD0239,2024-06-11,Wangari Njoroge,Kiambu,Sugar 1kg,Groceries,1,160,M-Pesa
+ORD0240,2024-06-16,Wanjiku Njuguna,Nakuru,Cooking Oil 1L,Groceries,3,340,Cash
+ORD0241,2024-02-17,Mutua Otieno,Uasin Gishu,Detergent 1kg,Household,4,410,M-Pesa
+ORD0242,2024-01-11,Owino Ochieng,Machakos,Cooking Oil 1L,Groceries,2,350,M-Pesa
+ORD0243,2024-06-23,Adhiambo Gichuru,Nyeri,School Bag,Stationery,1,1830,Airtel Money
+ORD0244,2024-05-20,Kamau Mwangi,Kilifi,Milk 500ml,Groceries,3,90,M-Pesa
+ORD0245,2024-01-03,Akinyi Ochieng,Kiambu,Milk 500ml,Groceries,2,40,M-Pesa
+ORD0246,2024-03-11,Simiyu Sang,Mombasa,Rice 2kg,Groceries,2,290,M-Pesa
+ORD0247,2024-06-26,Nasike Wekesa,Kajiado,Bread,Groceries,1,45,Cash
+ORD0248,2024-03-06,Otieno Otieno,Nairobi,Power Bank,Electronics,2,2530,M-Pesa
+ORD0249,2024-06-02,Kiprop Karanja,Nyeri,Sugar 1kg,Groceries,1,180,M-Pesa
+ORD0250,2024-02-12,Njeri Ochieng,Uasin Gishu,Pen (pack),Stationery,2,150,Airtel Money
+ORD0251,2024-04-25,Auma Sang,Uasin Gishu,Bread,Groceries,2,85,M-Pesa
+ORD0252,2024-01-04,Owino Wekesa,Nyeri,Cooking Oil 1L,Groceries,4,330,Cash
+ORD0253,2024-06-24,Adhiambo Gichuru,Mombasa,T-Shirt,Clothing,1,750,Cash
+ORD0254,2024-03-09,Mutua Njoroge,Nyeri,Power Bank,Electronics,1,2480,Card
+ORD0255,2024-05-26,Njeri Ruto,Meru,Cooking Oil 1L,Groceries,4,320,M-Pesa
+ORD0256,2024-05-18,Atieno Karanja,Machakos,Bedsheet,Household,2,2210,M-Pesa
+ORD0257,2024-06-22,Adhiambo Makau,Kajiado,Phone Charger,Electronics,2,850,M-Pesa
+ORD0258,2024-04-27,Atieno Mwangi,Meru,Earphones,Electronics,3,1180,Cash
+ORD0259,2024-05-13,Auma Musyoka,Uasin Gishu,Sugar 1kg,Groceries,1,160,M-Pesa
+ORD0260,2024-01-24,Kiprop Onyango,Uasin Gishu,Airtime Card,Telecom,1,100,M-Pesa
+ORD0261,2024-02-08,Mwangi Otieno,Kakamega,Pen (pack),Stationery,3,140,M-Pesa
+ORD0262,2024-01-21,Njeri Owuor,Nyeri,Rice 2kg,Groceries,2,300,M-Pesa
+ORD0263,2024-02-22,Nasike Sang,Kakamega,Earphones,Electronics,1,1180,M-Pesa
+ORD0264,2024-03-12,Mutua Ochieng,Kakamega,Airtime Card,Telecom,5,100,Cash
+ORD0265,2024-03-27,Chebet Njoroge,Machakos,Milk 500ml,Groceries,4,60,M-Pesa
+ORD0266,2024-06-29,Wangari Karanja,Kiambu,Cooking Oil 1L,Groceries,2,300,Cash
+ORD0267,2024-01-24,Auma Owuor,Nyeri,School Bag,Stationery,3,1790,M-Pesa
+ORD0268,2024-02-10,Wafula Barasa,Kajiado,Sugar 1kg,Groceries,1,180,M-Pesa
+ORD0269,2024-01-16,Atieno Kamau,Nairobi,Cooking Oil 1L,Groceries,5,320,M-Pesa
+ORD0270,2024-02-07,Nyambura Kamau,Mombasa,Sufuria Set,Household,1,3530,M-Pesa
+ORD0271,2024-01-27,Barasa Owuor,Uasin Gishu,Power Bank,Electronics,3,2530,M-Pesa
+ORD0272,2024-02-13,Wangari Barasa,Nakuru,Rice 2kg,Groceries,2,300,Card
+ORD0273,2024-02-19,Chelagat Otieno,Nakuru,Maize Flour 2kg,Groceries,3,210,Card
+ORD0274,2024-04-05,Simiyu Wekesa,Kakamega,Phone Charger,Electronics,5,840,Airtel Money
+ORD0275,2024-04-25,Nyambura Owuor,Mombasa,School Bag,Stationery,2,1780,M-Pesa
+ORD0276,2024-01-15,Kiprop Makau,Meru,Pen (pack),Stationery,1,120,Card
+ORD0277,2024-04-15,Mwangi Wekesa,Nairobi,Sandals,Clothing,1,950,M-Pesa
+ORD0278,2024-03-07,Barasa Ochieng,Uasin Gishu,Power Bank,Electronics,4,2510,M-Pesa
+ORD0279,2024-05-11,Otieno Kariuki,Meru,Bedsheet,Household,1,2190,M-Pesa
+ORD0280,2024-02-21,Wafula Langat,Kisumu,Power Bank,Electronics,1,2490,Airtel Money
+ORD0281,2024-04-16,Kiprop Otieno,Kajiado,Phone Charger,Electronics,1,840,Airtel Money
+ORD0282,2024-05-09,Nyambura Musyoka,Nakuru,Milk 500ml,Groceries,2,40,M-Pesa
+ORD0283,2024-04-21,Otieno Langat,Mombasa,Sufuria Set,Household,1,3500,M-Pesa
+ORD0284,2024-05-13,Maina Barasa,Kajiado,Bread,Groceries,4,65,M-Pesa
+ORD0285,2024-05-06,Maina Ruto,Nakuru,Sugar 1kg,Groceries,5,150,M-Pesa
+ORD0286,2024-01-17,Wambui Musyoka,Machakos,Airtime Card,Telecom,1,100,Cash
+ORD0287,2024-06-12,Nasike Karanja,Kiambu,Cooking Oil 1L,Groceries,1,330,M-Pesa
+ORD0288,2024-03-09,Mwangi Njoroge,Nyeri,Bedsheet,Household,4,2200,Cash
+ORD0289,2024-04-05,Kibet Gichuru,Nairobi,Pen (pack),Stationery,1,100,M-Pesa
+ORD0290,2024-03-03,Owino Owuor,Kajiado,Sandals,Clothing,1,940,Cash
+ORD0291,2024-05-06,Wangari Musyoka,Nairobi,Cooking Oil 1L,Groceries,4,320,M-Pesa
+ORD0292,2024-01-23,Mwangi Gichuru,Nakuru,Detergent 1kg,Household,1,410,M-Pesa
+ORD0293,2024-01-08,Wanjiku Ochieng,Kajiado,Power Bank,Electronics,2,2500,Cash
+ORD0294,2024-06-12,Kibet Makau,Meru,Earphones,Electronics,4,1180,M-Pesa
+ORD0295,2024-01-25,Wambui Njoroge,Nairobi,Sandals,Clothing,1,940,M-Pesa
+ORD0296,2024-03-12,Kamau Ochieng,Kiambu,Sandals,Clothing,2,980,M-Pesa
+ORD0297,2024-02-07,Akinyi Sang,Kakamega,Milk 500ml,Groceries,4,60,Cash
+ORD0298,2024-04-09,Wambui Langat,Nyeri,Bread,Groceries,5,45,Cash
+ORD0299,2024-01-14,Maina Njuguna,Uasin Gishu,Sufuria Set,Household,1,3480,M-Pesa
+ORD0300,2024-05-24,Chelagat Owuor,Machakos,Exercise Book,Stationery,4,75,Cash
