@@ -90,13 +90,11 @@ print(f"Q14: Revenue for 'Groceries' = KES {revenue_for_category(rows, 'Grocerie
 # Q15: Count orders per month (YYYY-MM). Which month had the most?
 month_counts = {}
 for r in rows:
-    # order_date is M/D/YYYY -> convert to YYYY-MM
-    m, d, y = r["order_date"].split("/")
-    month_key = f"{y}-{int(m):02d}"
+    month_key = r["order_date"][:7]   # "2024-01-13" -> "2024-01"
     month_counts[month_key] = month_counts.get(month_key, 0) + 1
 
 print("Q15: Orders per month:")
 for month, cnt in sorted(month_counts.items()):
     print(f"     {month}: {cnt}")
 best_month = max(month_counts.items(), key=lambda x: x[1])
-print(f"     Month with most orders: {best_mont
+print(f"     Month with most orders: {best_month[0]} ({best_month[1]} orders)")
